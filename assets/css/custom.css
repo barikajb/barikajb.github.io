@@ -1,0 +1,45 @@
+/* Changes to the vCard template for this site */
+.avatar-box img{border-radius:inherit;aspect-ratio:1;object-fit:cover}
+.about-text a,.timeline-text a{display:inline;color:var(--orange-yellow-crayola);text-decoration:underline;text-underline-offset:3px}
+.project-text{margin:6px 10px 0;color:var(--light-gray);font-size:var(--fs-6);font-weight:var(--fw-300);line-height:1.6}
+.project-img img{object-position:left top}
+.skills-item p{color:var(--light-gray);font-size:var(--fs-6);font-weight:var(--fw-300);line-height:1.6}
+.skills-item h4{margin-bottom:4px}
+.contact-cards{display:grid;gap:20px;margin-bottom:10px}
+.contact-cards p{color:var(--light-gray);font-size:var(--fs-6);font-weight:var(--fw-300);line-height:1.6;margin:6px 0 18px}
+.contact-cards .content-card{padding:25px;cursor:default}
+.contact-cards .form-btn{width:max-content;max-width:100%;padding:13px 20px;margin:0}
+:is(a,button):focus-visible{outline:2px solid var(--orange-yellow-crayola);outline-offset:3px}
+.navbar-link{min-height:44px}
+@media(min-width:768px){.contact-cards{grid-template-columns:1fr 1fr}}
+@media(min-width:1024px){.project-list{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.h2,.h3,.h4,.h5,.project-title,.form-btn span{text-transform:none}
+.project-img{height:auto;aspect-ratio:8/5}
+.service-icon-box ion-icon{font-size:40px;margin:auto;color:var(--orange-yellow-crayola)}
+.avatar-box img{background:var(--onyx);padding:12%}
+
+/* Eden logo blue: #00d2ff to #007bff (replaces the template's gold) */
+:root{
+  --orange-yellow-crayola:#00c3ff;
+  --vegas-gold:#4db5ee;
+  --text-gradient-yellow:linear-gradient(to right,#00d2ff,#007bff);
+  --bg-gradient-yellow-1:linear-gradient(to bottom right,#00d2ff 0%,rgb(0 123 255 / 0) 50%);
+  --bg-gradient-yellow-2:linear-gradient(135deg,rgb(0 210 255 / .25) 0%,rgb(0 123 255 / 0) 59.86%),hsl(240,2%,13%);
+}
+::selection{background:#007bff;color:#fff}
+
+/* Resume and wider content */
+.timeline-org{color:var(--white-2);font-size:var(--fs-6);margin-bottom:6px}
+.timeline-points{color:var(--light-gray);font-size:var(--fs-6);font-weight:var(--fw-300);line-height:1.6;max-width:700px;padding-left:18px}
+.timeline-points li{list-style:disc;margin-bottom:4px}
+.sidebar.active{max-height:760px}
+.info-content .name{white-space:normal}
+@media(min-width:768px){.project-item.wide{grid-column:1/-1}.wide .project-img{aspect-ratio:16/9}}
+
+/* Light border around each project */
+.project-list{gap:24px}
+.project-item>a{height:100%;padding:14px 14px 20px;border:1px solid rgb(255 255 255 / .32);border-radius:20px;transition:border-color var(--transition-1)}
+.project-item>a:is(:hover,:focus-visible){border-color:var(--orange-yellow-crayola)}
+.project-item .project-img{border-radius:12px}
+.project-title,.project-category{margin-left:4px}.project-text{margin-inline:4px}
